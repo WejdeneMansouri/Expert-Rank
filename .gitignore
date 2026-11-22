@@ -1,0 +1,27 @@
+
+# Donnees et fichiers generes
+data/raw/
+data/results/
+data/streaming/
+
+# Scala et sbt
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets et logs
+.env
+.env.*
+*.log
