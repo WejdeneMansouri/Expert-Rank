@@ -3,12 +3,13 @@ package expertrank
 
 import org.apache.spark.SparkContext
 import org.apache.spark.sql.SparkSession
+import org.apache.spark.sql.functions._
 import org.apache.spark.graphx._
 import org.apache.spark.rdd.RDD
 
 object SnapGraphLoader {
 
-  // Charger un fichier SNAP
+  // 1. Chargeur original Math Overflow
   def charger(
       sc: SparkContext,
       typeInteraction: String
@@ -26,7 +27,62 @@ object SnapGraphLoader {
       }
   }
 
-  // Construire un graphe pondéré
+  // 2. Nouveau chargeur compatible avec les deux datasets
+  def charger(
+      spark: SparkSession,
+      dataset: String,
+      typeInteraction: String
+  ): RDD[(Long, Long, Long)] = {
+
+    val nomDataset =
+      dataset.toLowerCase(java.util.Locale.ROOT)
+
+    val typeNormalise =
+      typeInteraction.toUpperCase(java.util.Locale.ROOT)
+
+    require(
+      Set("A2Q", "C2Q", "C2A").contains(typeNormalise),
+      "Type d'interaction non valide"
+    )
+
+    nomDataset match {
+
+      case "mathoverflow" =>
+
+        charger(
+          spark.sparkContext,
+          typeNormalise.toLowerCase(java.util.Locale.ROOT)
+        )
+
+      case "stackoverflow" =>
+
+        val chemin =
+          "file:///opt/expertrank/data/raw/stackoverflow_parquet"
+
+        spark.read
+          .parquet(chemin)
+          .filter(
+            col("type_interaction") === typeNormalise
+          )
+          .select("src", "dst", "unix_ts")
+          .rdd
+          .map { ligne =>
+            (
+              ligne.getLong(0),
+              ligne.getLong(1),
+              ligne.getLong(2)
+            )
+          }
+
+      case autre =>
+
+        throw new IllegalArgumentException(
+          "Dataset inconnu : " + autre
+        )
+    }
+  }
+
+  // 3. Construire un graphe pondere
   def construireGraphe(
       interactions: RDD[(Long, Long, Long)]
   ): Graph[Long, Long] = {
@@ -45,6 +101,7 @@ object SnapGraphLoader {
     Graph.fromEdges(aretes, 0L)
   }
 
+  // 4. Programme principal original
   def main(args: Array[String]): Unit = {
 
     val spark = SparkSession.builder()
@@ -53,15 +110,12 @@ object SnapGraphLoader {
 
     val sc = spark.sparkContext
 
-    // Charger les trois types
     val a2q = charger(sc, "a2q")
     val c2q = charger(sc, "c2q")
     val c2a = charger(sc, "c2a")
 
-    // Construire le graphe global
     val global = a2q.union(c2q).union(c2a)
 
-    // Comparer les quatre graphes
     val datasets = Seq(
       ("A2Q", a2q),
       ("C2Q", c2q),

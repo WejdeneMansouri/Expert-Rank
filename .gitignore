@@ -3,6 +3,8 @@
 data/raw/
 data/results/
 data/streaming/
+data/processed/
+data/logs/
 
 # Scala et sbt
 target/
@@ -10,6 +12,8 @@ project/target/
 project/project/
 .bsp/
 .metals/
+*.class
+*.jar
 
 # Python
 __pycache__/
@@ -25,3 +29,9 @@ venv/
 .env
 .env.*
 *.log
+
+# Fichiers temporaires et sauvegardes
+*.bak
+*.tmp
+*.swp
+*.crc
