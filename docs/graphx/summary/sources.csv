@@ -1,0 +1,36 @@
+﻿graphe,module,chemin,marqueur
+A2Q,degres/distributions,degree_distribution_a2q,_SUCCESS
+A2Q,construction N/M/W (controle indirect),degree_distribution_a2q,_SUCCESS
+A2Q,CC,connected_components_a2q\summary,_SUCCESS
+A2Q,SCC,strongly_connected_components_a2q_v3_run01\summary,_SUCCESS
+A2Q,triangles,triangle_counting_a2q\summary,_SUCCESS
+A2Q,LPA,label_propagation_a2q_iter5\summary,_SUCCESS
+A2Q,comparaison PR/InDegree,comparison_pagerank_indegree_a2q\metrics,_SUCCESS
+A2Q,Top PageRank V4 synchrone,pagerank_v4_direct_0.001\top100_scores_convergents,_SUCCESS
+C2Q,degres/distributions,degree_distribution_c2q,_SUCCESS
+C2Q,construction,edge_preparation_c2q\summary,_SUCCESS
+C2Q,CC,connected_components_c2q\summary,_VALIDATED + _SUCCESS
+C2Q,SCC,strongly_connected_components_c2q_v4_run01\phase_c_trim4_iter100\summary,_VALIDATED + _SUCCESS
+C2Q,triangles,triangle_counting_c2q\summary,_VALIDATED + _SUCCESS
+C2Q,LPA,label_propagation_c2q_iter5\summary,_VALIDATED + _SUCCESS
+C2Q,comparaison PR/InDegree,comparison_pagerank_indegree_c2q\metrics,_SUCCESS
+C2Q,PageRank natif,pagerank_statistics_c2q_direct_0.001,_SUCCESS
+C2Q,Top PageRank GraphX natif,top_pagerank_c2q_direct_0.001,_SUCCESS
+C2A,degres/distributions,degree_distribution_c2a,_SUCCESS
+C2A,construction,edge_preparation_c2a\summary,_SUCCESS
+C2A,CC,connected_components_c2a\summary,_VALIDATED + _SUCCESS
+C2A,SCC,strongly_connected_components_c2a_v4_run01\phase_c_trim4_iter100\summary,_VALIDATED + _SUCCESS
+C2A,triangles,triangle_counting_c2a\summary,_VALIDATED + _SUCCESS
+C2A,LPA,label_propagation_c2a_iter5\summary,_VALIDATED + _SUCCESS
+C2A,comparaison PR/InDegree,comparison_pagerank_indegree_c2a\metrics,_SUCCESS
+C2A,PageRank natif,pagerank_statistics_c2a_direct_0.001,_SUCCESS
+C2A,Top PageRank GraphX natif,top_pagerank_c2a_direct_0.001,_SUCCESS
+GLOBAL,degres/distributions,degree_distribution_global,_SUCCESS
+GLOBAL,construction,edge_preparation_global\summary,_SUCCESS
+GLOBAL,CC,connected_components_global\summary,_VALIDATED + _SUCCESS
+GLOBAL,SCC,strongly_connected_components_global_v4_run01\phase_c_trim4_iter100\summary,_VALIDATED + _SUCCESS
+GLOBAL,triangles,triangle_counting_global\summary,_VALIDATED + _SUCCESS
+GLOBAL,LPA,label_propagation_global_iter5\summary,_VALIDATED + _SUCCESS
+GLOBAL,comparaison PR/InDegree,comparison_pagerank_indegree_global\metrics,_SUCCESS
+GLOBAL,PageRank GLOBAL V3,pagerank_global_v3_direct_0.001\run01\final_724a21009acb4dccb2f1a8c918ef25d6\summary,_VALIDATED + _SUCCESS
+GLOBAL,Top PageRank V3 synchrone reprise,pagerank_global_v3_direct_0.001\run01\final_724a21009acb4dccb2f1a8c918ef25d6\top100,_SUCCESS

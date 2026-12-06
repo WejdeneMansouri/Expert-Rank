@@ -548,3 +548,110 @@ Les datasets volumineux, les résultats générés, les logs, les checkpoints et
 Le dépôt contient principalement le code source, les scripts de préparation et de visualisation, les configurations et la documentation.
 
 Branche de développement : `sirine`.
+
+
+## Mise à jour du 6 décembre 2026 — Finalisation GraphX
+
+### État d'avancement
+
+Les 36 blocs de calcul de la matrice GraphX sont terminés et validés sur le dataset Stack Overflow.
+
+| Fonctionnalité | A2Q | C2Q | C2A | GLOBAL |
+|---|---|---|---|---|
+| Construction | OK | OK | OK | OK |
+| Degrés simples et pondérés | OK | OK | OK | OK |
+| Distributions | OK | OK | OK | OK |
+| PageRank | OK | OK | OK | OK |
+| Comparaison PageRank/InDegree | OK | OK | OK | OK |
+| Connected Components | OK | OK | OK | OK |
+| Strongly Connected Components | OK | OK | OK | OK |
+| Triangle Counting | OK | OK | OK | OK |
+| Label Propagation | OK | OK | OK | OK |
+
+**Avancement de la matrice GraphX : 100 % (36/36).**
+
+### Résultats scientifiques définitifs
+
+| Indicateur | A2Q | C2Q | C2A | GLOBAL |
+|---|---:|---:|---:|---:|
+| Utilisateurs | 2464606 | 1655353 | 1646338 | 2601977 |
+| Interactions | 17823525 | 20268151 | 25405374 | 63497050 |
+| Arcs orientés agrégés | 16266395 | 11226829 | 11370342 | 36233450 |
+| Composantes connexes | 45250 | 29274 | 14151 | 23580 |
+| Composantes fortement connexes | 2053525 | 1486812 | 1235049 | 953658 |
+| Triangles uniques | 11374699 | 4962223 | 30730001 | 114206974 |
+| Communautés LPA | 99412 | 54301 | 35307 | 37732 |
+
+### Validation des SCC
+
+Les quatre graphes ont été validés indépendamment par l'algorithme de Kosaraju.
+
+La stratégie adoptée combine :
+
+- Une réduction exacte par Trim.
+- Une propagation bidirectionnelle avec Pregel.
+- Un calcul GraphX SCC sur le graphe résiduel.
+- Une validation indépendante sur le graphe original.
+
+Pour GLOBAL, les 36233450 arcs originaux ont été vérifiés sans aucun désaccord dans les affectations des utilisateurs.
+
+### Triangle Counting
+
+| Indicateur | A2Q | C2Q | C2A | GLOBAL |
+|---|---:|---:|---:|---:|
+| Clustering local moyen (%) | 1,4911 | 2,8832 | 5,3457 | 9,2731 |
+| Transitivité globale (%) | 0,4730 | 0,1849 | 1,5066 | 1,0528 |
+
+La combinaison des trois types d'interactions révèle au moins 67140051 triangles absents des graphes individuels.
+
+### Détection des communautés
+
+| Indicateur | A2Q | C2Q | C2A | GLOBAL |
+|---|---:|---:|---:|---:|
+| Communautés | 99412 | 54301 | 35307 | 37732 |
+| Plus grande communauté | 2158517 | 1006129 | 1583499 | 2533089 |
+| Modularité | 0,013502 | 0,056813 | 0,002090 | 0,000778 |
+
+Le protocole utilise cinq itérations de Label Propagation pour chacun des quatre graphes.
+
+Les invariants de calcul sont respectés. Cependant, les faibles valeurs de modularité indiquent une séparation communautaire limitée. La convergence et l'optimalité des partitions ne sont pas garanties.
+
+### Nouveaux programmes
+
+| Fichier | Fonction |
+|---|---|
+| StackOverflowMultiTriangleCounting.scala | Comptage des triangles et analyse du clustering |
+| StackOverflowMultiLabelPropagation.scala | Détection et évaluation des communautés |
+| summarize_graphx.py | Centralisation automatique des résultats GraphX |
+| plot_graphx_synthesis.py | Génération de 14 visualisations scientifiques |
+
+### Génération de la synthèse et des visualisations
+
+Depuis la racine du projet :
+
+```powershell
+python .\scripts\summarize_graphx.py
+python .\scripts\plot_graphx_synthesis.py
+```
+
+Ces scripts exploitent les résultats précédemment sauvegardés sans relancer les calculs Spark.
+
+La synthèse comparative et les 14 visualisations ont été générées avec succès le 6 décembre 2026.
+
+### Travaux restants sur Stack Overflow
+
+- [x] Préparation des données.
+- [x] Construction des quatre graphes.
+- [x] Calculs GraphX.
+- [x] Validation des résultats.
+- [x] Synthèse comparative.
+- [x] Visualisations scientifiques GraphX.
+- [ ] Spark SQL : analyses temporelles.
+- [ ] Spark MLlib : prédiction de la rétention.
+- [ ] Comparaison des modèles avec et sans caractéristiques GraphX.
+- [ ] Structured Streaming : classement dynamique.
+- [ ] Rapport final et préparation de la soutenance.
+
+Les analyses Spark SQL, Machine Learning et Streaming ont déjà été expérimentées sur le prototype Math Overflow. Leur application au dataset complet Stack Overflow reste à réaliser.
+
+Le taux de 100 % concerne exclusivement la matrice des traitements GraphX et non la totalité du projet ExpertRank.

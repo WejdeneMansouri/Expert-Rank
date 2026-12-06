@@ -1,0 +1,15 @@
+﻿fichier,titre,interpretation
+01_dimensions.png,Dimensions des réseaux,Interactions originales ; arcs orientés agrégés par couple source-destination.
+02_degres_moyens.png,Degrés moyens simples et pondérés,Les boucles sont conservées ; le degré total est la somme des degrés entrant et sortant.
+03_degres_nuls.png,Utilisateurs de degré nul,Degrés simples orientés ; chaque graphe a son propre ensemble de sommets.
+04_distributions_simples.png,Distributions des degrés simples,Fréquences et CCDF log-log ; zéros indiqués dans les légendes.
+05_distributions_ponderees.png,Distributions des degrés pondérés,Fréquences et CCDF log-log ; zéros indiqués dans les légendes.
+06_pagerank_correlation.png,PageRank et degré entrant,"Corrélations issues des bilans de comparaison ; centralité structurelle, pas expertise vérifiée."
+07_pagerank_top_communs.png,Recouvrement PageRank / InDegree,"Les deux séries sont des effectifs, avec des maxima respectifs de 10 et 100."
+08_connexite_geante.png,Taille relative des composantes géantes,CC : orientation ignorée. SCC : accessibilité mutuelle par chemins orientés.
+09_nombre_composantes.png,Nombre de composantes connexes et fortement connexes,Les SCC ont été vérifiées indépendamment avec Kosaraju.
+10_triangles.png,Nombre de triangles uniques,"Projection simple non orientée, sans boucles ni doublons."
+11_clustering.png,Cohésion locale et transitivité globale,Moyenne des coefficients locaux et proportion globale de triplets fermés : deux mesures distinctes.
+12_communautes.png,Taille relative de la communauté dominante,"Label Propagation : cinq itérations, sans garantie de convergence."
+13_modularite.png,Modularité des partitions Label Propagation,Valeurs proches de zéro : séparation communautaire limitée pour les partitions obtenues.
+14_reduction_scc.png,Réduction des arcs avant SCC natif résiduel,"Les arcs retirés ont été traités dans Trim/Pregel ; réduction de taille, pas mesure de gain de temps."
