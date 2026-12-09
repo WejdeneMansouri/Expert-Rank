@@ -1,0 +1,290 @@
+{
+  "nb_utilisateurs": 2601977,
+  "nb_interactions": 63497050,
+  "nb_lignes_csv": 8667,
+  "nb_controles": 39,
+  "annual_activity": [
+    {
+      "annee": "2008",
+      "mois_observes": 5,
+      "A2Q": 198483,
+      "C2Q": 20927,
+      "C2A": 113358,
+      "total": 332768
+    },
+    {
+      "annee": "2009",
+      "mois_observes": 12,
+      "A2Q": 848348,
+      "C2Q": 260266,
+      "C2A": 928476,
+      "total": 2037090
+    },
+    {
+      "annee": "2010",
+      "mois_observes": 12,
+      "A2Q": 1448745,
+      "C2Q": 724400,
+      "C2A": 1779746,
+      "total": 3952891
+    },
+    {
+      "annee": "2011",
+      "mois_observes": 12,
+      "A2Q": 2257736,
+      "C2Q": 1669677,
+      "C2A": 3067530,
+      "total": 6994943
+    },
+    {
+      "annee": "2012",
+      "mois_observes": 12,
+      "A2Q": 2809957,
+      "C2Q": 2819739,
+      "C2A": 4112988,
+      "total": 9742684
+    },
+    {
+      "annee": "2013",
+      "mois_observes": 12,
+      "A2Q": 3298161,
+      "C2Q": 4086120,
+      "C2A": 4956522,
+      "total": 12340803
+    },
+    {
+      "annee": "2014",
+      "mois_observes": 12,
+      "A2Q": 3194190,
+      "C2Q": 4604629,
+      "C2A": 4772648,
+      "total": 12571467
+    },
+    {
+      "annee": "2015",
+      "mois_observes": 12,
+      "A2Q": 3171375,
+      "C2Q": 5052132,
+      "C2A": 4764367,
+      "total": 12987874
+    },
+    {
+      "annee": "2016",
+      "mois_observes": 3,
+      "A2Q": 596530,
+      "C2Q": 1030261,
+      "C2A": 909739,
+      "total": 2536530
+    }
+  ],
+  "peak_month": {
+    "mois": "2014-03",
+    "A2Q": "317681",
+    "C2Q": "436640",
+    "C2A": "478460",
+    "total": "1232781"
+  },
+  "peak_quarter_participants": {
+    "annee": "2015",
+    "trimestre": "4",
+    "nb_interactions": "3246330",
+    "nb_emetteurs": "363907",
+    "nb_recepteurs": "428736",
+    "nb_participants": "500740",
+    "interactions_par_emetteur": "8.920768218253565"
+  },
+  "peak_mau": {
+    "date": "2016-03-04",
+    "jour": "2772",
+    "nb_emetteurs_actifs": "192902",
+    "fenetre_complete": "true"
+  },
+  "peak_day": {
+    "date": "2016-03-03",
+    "jour": "2771",
+    "A2Q": "11701",
+    "C2Q": "22581",
+    "C2A": "18164",
+    "total": "52446"
+  },
+  "peak_week": {
+    "date": "2016-03-05",
+    "jour": "2773",
+    "a2q_7j": "68769",
+    "c2q_7j": "128644",
+    "c2a_7j": "105167",
+    "total_7j": "302580",
+    "fenetre_complete": "true"
+  },
+  "engagement": [
+    {
+      "categorie": "MULTI_JOURS",
+      "nb_utilisateurs": "1281702",
+      "total_emises": "62007112",
+      "total_recues": "59839184",
+      "moyenne_jours_actifs": "17.467944186714227",
+      "moyenne_emises": "48.37872766056385",
+      "pourcentage_global": "49.2588",
+      "pourcentage_emetteurs": "57.5724",
+      "part_interactions_emises_pct": "97.6535"
+    },
+    {
+      "categorie": "OCCASIONNEL",
+      "nb_utilisateurs": "944541",
+      "total_emises": "1489938",
+      "total_recues": "2619074",
+      "moyenne_jours_actifs": "1.0",
+      "moyenne_emises": "1.5774201437523623",
+      "pourcentage_global": "36.3009",
+      "pourcentage_emetteurs": "42.4276",
+      "part_interactions_emises_pct": "2.3465"
+    },
+    {
+      "categorie": "SANS_EMISSION",
+      "nb_utilisateurs": "375734",
+      "total_emises": "0",
+      "total_recues": "1038792",
+      "moyenne_jours_actifs": "0.0",
+      "moyenne_emises": "0.0",
+      "pourcentage_global": "14.4403",
+      "pourcentage_emetteurs": "",
+      "part_interactions_emises_pct": "0.0"
+    }
+  ],
+  "roles": [
+    {
+      "role": "RECEPTEUR_UNIQUEMENT",
+      "count": "375734",
+      "pourcentage": "14.4403"
+    },
+    {
+      "role": "EMETTEUR_UNIQUEMENT",
+      "count": "305311",
+      "pourcentage": "11.7338"
+    },
+    {
+      "role": "EMETTEUR_RECEPTEUR",
+      "count": "1920932",
+      "pourcentage": "73.8259"
+    }
+  ],
+  "reciprocity": [
+    {
+      "type_graphe": "A2Q",
+      "nb_arcs_sans_boucles": "15801794",
+      "nb_paires": "15786816",
+      "nb_paires_reciproques": "14978",
+      "nb_paires_non_reciproques": "15771838",
+      "reciprocite_pct": "0.18957341172780762"
+    },
+    {
+      "type_graphe": "C2Q",
+      "nb_arcs_sans_boucles": "10106821",
+      "nb_paires": "10101644",
+      "nb_paires_reciproques": "5177",
+      "nb_paires_non_reciproques": "10096467",
+      "reciprocite_pct": "0.10244566516019231"
+    },
+    {
+      "type_graphe": "C2A",
+      "nb_arcs_sans_boucles": "10952124",
+      "nb_paires": "10729258",
+      "nb_paires_reciproques": "222866",
+      "nb_paires_non_reciproques": "10506392",
+      "reciprocite_pct": "4.0698224380951125"
+    },
+    {
+      "type_graphe": "GLOBAL",
+      "nb_arcs_sans_boucles": "34875684",
+      "nb_paires": "28183518",
+      "nb_paires_reciproques": "6692166",
+      "nb_paires_non_reciproques": "21491352",
+      "reciprocite_pct": "38.37726021373516"
+    }
+  ],
+  "sessions": {
+    "nb_sessions": "37359726",
+    "nb_utilisateurs": "2226243",
+    "total_interactions": "63497050",
+    "moyenne_interactions_session": "1.6996123044371363",
+    "duree_moyenne_sec": "375.3780091695533",
+    "duree_max_sec": "56025",
+    "max_interactions_session": "266",
+    "sessions_une_interaction": "25808761",
+    "sessions_duree_nulle": "25809043"
+  },
+  "profiles_statistics": [
+    {
+      "summary": "count",
+      "nb_interactions_emises": "2601977",
+      "nb_interactions_recues": "2601977",
+      "nb_jours_actifs": "2601977",
+      "duree_activite_jours": "2601977",
+      "recence_jours": "2226243",
+      "frequence_journaliere": "2226243"
+    },
+    {
+      "summary": "mean",
+      "nb_interactions_emises": "24.403386348149887",
+      "nb_interactions_recues": "24.403386348149887",
+      "nb_jours_actifs": "8.96750432459626",
+      "duree_activite_jours": "367.112032888838",
+      "recence_jours": "667.4456548543892",
+      "frequence_journaliere": "1.7989756207465275"
+    },
+    {
+      "summary": "stddev",
+      "nb_interactions_emises": "271.93638611903253",
+      "nb_interactions_recues": "174.9803879338257",
+      "nb_jours_actifs": "40.53699945587784",
+      "duree_activite_jours": "571.6316895514469",
+      "recence_jours": "595.1823860597151",
+      "frequence_journaliere": "1.273128979878438"
+    },
+    {
+      "summary": "min",
+      "nb_interactions_emises": "0",
+      "nb_interactions_recues": "0",
+      "nb_jours_actifs": "0",
+      "duree_activite_jours": "0",
+      "recence_jours": "0",
+      "frequence_journaliere": "1.0"
+    },
+    {
+      "summary": "25%",
+      "nb_interactions_emises": "1",
+      "nb_interactions_recues": "1",
+      "nb_jours_actifs": "1",
+      "duree_activite_jours": "0",
+      "recence_jours": "165",
+      "frequence_journaliere": "1.0"
+    },
+    {
+      "summary": "50%",
+      "nb_interactions_emises": "2",
+      "nb_interactions_recues": "4",
+      "nb_jours_actifs": "1",
+      "duree_activite_jours": "28",
+      "recence_jours": "506",
+      "frequence_journaliere": "1.375"
+    },
+    {
+      "summary": "75%",
+      "nb_interactions_emises": "8",
+      "nb_interactions_recues": "13",
+      "nb_jours_actifs": "4",
+      "duree_activite_jours": "567",
+      "recence_jours": "1034",
+      "frequence_journaliere": "2.0"
+    },
+    {
+      "summary": "max",
+      "nb_interactions_emises": "101663",
+      "nb_interactions_recues": "93143",
+      "nb_jours_actifs": "2703",
+      "duree_activite_jours": "2774",
+      "recence_jours": "2773",
+      "frequence_journaliere": "52.375626043405674"
+    }
+  ]
+}

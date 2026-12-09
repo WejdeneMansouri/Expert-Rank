@@ -1,0 +1,14 @@
+﻿module,chemin,marqueur
+monthly_interactions,sql_temporal\monthly_interactions,_SUCCESS
+quarterly_active_users,sql_temporal\quarterly_active_users,_SUCCESS
+active_users_30days,sql_temporal\active_users_30days,_SUCCESS
+profiles_statistics,sql_temporal\profiles_statistics,_SUCCESS
+user_engagement,sql_temporal\user_engagement,_SUCCESS
+user_roles,sql_temporal\user_roles,_SUCCESS
+reciprocity,sql_temporal\reciprocity,_SUCCESS
+sessions_summary,sql_temporal\sessions_summary,_SUCCESS
+top100_sessions_duration,sql_temporal\top100_sessions_duration,_SUCCESS
+top100_sessions_intensity,sql_temporal\top100_sessions_intensity,_SUCCESS
+daily_interactions,sql_temporal\daily_interactions,_SUCCESS
+weekly_interactions,sql_temporal\weekly_interactions,_SUCCESS
+GraphX,graphx_synthesis/graphx_comparison.csv,_VALIDATED (dossier)

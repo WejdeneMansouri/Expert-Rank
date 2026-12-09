@@ -1,0 +1,40 @@
+﻿controle,statut
+monthly_interactions : nombre de lignes,PASS
+quarterly_active_users : nombre de lignes,PASS
+active_users_30days : nombre de lignes,PASS
+profiles_statistics : nombre de lignes,PASS
+user_engagement : nombre de lignes,PASS
+user_roles : nombre de lignes,PASS
+reciprocity : nombre de lignes,PASS
+sessions_summary : nombre de lignes,PASS
+top100_sessions_duration : nombre de lignes,PASS
+top100_sessions_intensity : nombre de lignes,PASS
+daily_interactions : nombre de lignes,PASS
+weekly_interactions : nombre de lignes,PASS
+monthly : totaux par type,PASS
+monthly : total global,PASS
+monthly : invariants par ligne,PASS
+daily : totaux par type,PASS
+daily : total global,PASS
+daily : invariants par ligne,PASS
+daily : calendrier,PASS
+MAU : calendrier,PASS
+weekly : calendrier,PASS
+Concordance jours/mois,PASS
+Concordance jours/trimestres,PASS
+Participants trimestriels,PASS
+Toutes les fenetres 7 jours,PASS
+MAU : fenetres et bornes,PASS
+Engagement : effectifs et interactions,PASS
+Roles : effectifs,PASS
+Roles/engagement : emetteurs,PASS
+Profils : effectifs et moyennes,PASS
+Sessions : effectifs et moyenne,PASS
+top100_sessions_duration : invariants,PASS
+top100_sessions_intensity : invariants,PASS
+GraphX : marqueur valide,PASS
+Reciprocite : types,PASS
+A2Q : reciprocite/GraphX,PASS
+C2Q : reciprocite/GraphX,PASS
+C2A : reciprocite/GraphX,PASS
+GLOBAL : reciprocite/GraphX,PASS
