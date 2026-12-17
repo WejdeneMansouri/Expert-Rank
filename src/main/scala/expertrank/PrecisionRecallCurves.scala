@@ -16,8 +16,10 @@ object PrecisionRecallCurves {
 
     import spark.implicits._
 
-    val dossier =
-      "file:///opt/expertrank/data/results/"
+    // Dossier des resultats : argument 0 (Stack Overflow) ou prototype Math Overflow par defaut
+    val dossier = args.headOption
+      .getOrElse("file:///opt/expertrank/data/results/")
+      .stripSuffix("/") + "/"
 
     // 1. Les six modeles deja entraines
     val modeles = Seq(

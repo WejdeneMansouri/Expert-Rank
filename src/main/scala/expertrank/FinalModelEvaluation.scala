@@ -19,8 +19,10 @@ object FinalModelEvaluation {
 
     import spark.implicits._
 
-    val dossier =
-      "file:///opt/expertrank/data/results/"
+    // Dossier des resultats : argument 0 (Stack Overflow) ou prototype Math Overflow par defaut
+    val dossier = args.headOption
+      .getOrElse("file:///opt/expertrank/data/results/")
+      .stripSuffix("/") + "/"
 
     // 2. Charger UNIQUEMENT le jeu TEST
     val test = spark.read.parquet(

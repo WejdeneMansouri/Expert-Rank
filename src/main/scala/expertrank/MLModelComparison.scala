@@ -12,8 +12,10 @@ object MLModelComparison {
       .appName("ExpertRank - ML Model Comparison")
       .getOrCreate()
 
-    val dossier =
-      "file:///opt/expertrank/data/results/"
+    // Dossier des resultats : argument 0 (Stack Overflow) ou prototype Math Overflow par defaut
+    val dossier = args.headOption
+      .getOrElse("file:///opt/expertrank/data/results/")
+      .stripSuffix("/") + "/"
 
     // 1. Nos trois algorithmes
     val sources = Seq(
